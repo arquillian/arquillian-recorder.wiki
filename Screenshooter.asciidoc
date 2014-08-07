@@ -1,8 +1,8 @@
 === Not just API
 In this repository you can find just high level API for implementing a whatever screenshooter you like. In the same time we are providing you two implementations, which differs in the platforms they are intended to be used for:
 
-* https://github.com/arquillian/arquillian-graphene/tree/master/extension/screenshooter[Arquillian Graphene screenshooter] - desktop browser level screenshots of your Graphene (aka WebDriver on steroids) functional tests
-* https://github.com/arquillian/arquillian-droidium/tree/master/droidium-screenshooter[Arquillian Droidium screenshooter] - mobile level screenshots both of your Android native and web apps
+* https://github.com/arquillian/arquillian-graphene/tree/master/extension/screenshooter[Arquillian Graphene screenshooter] - desktop browser level screenshots of web app, taken while running your Graphene (aka WebDriver on steroids) functional tests
+* https://github.com/arquillian/arquillian-droidium/tree/master/droidium-screenshooter[Arquillian Droidium screenshooter] - mobile level screenshots both of your Android native and web apps, taken while running Droidium functional tests
 
 === Method-level screenshots
 
