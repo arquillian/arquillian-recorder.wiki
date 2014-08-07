@@ -1,6 +1,6 @@
 = Arquillian Recorder docs
 
-Arquillian Recorder project brings realtime reports of your Arquillian tests. You can report your own report informations by firing SPI events from your extension and you can implement your own screenshooters and video recorders of your tests by base screenshooter and video recorder implementations on top of which you build your target implementation very easily.
+Arquillian Recorder project brings neat reports of your Arquillian tests. Under following pages you can find more information how to incorporate particular features into your test suites.
 
 . https://github.com/arquillian/arquillian-recorder/wiki/Reporter[Reporter]
 . https://github.com/arquillian/arquillian-recorder/wiki/Screenshooter[Screenshooter]
