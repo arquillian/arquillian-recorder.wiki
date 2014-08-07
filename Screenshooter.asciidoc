@@ -74,5 +74,3 @@ public class TestCase
     }
 }
 ----
-
-You can take your screenshots even on every interaction with injected WebDriver. E.g. when you do +driver.get()+, screenshot will be taken. This is feature of https://github.com/arquillian/arquillian-graphene/tree/2.1.0.Alpha1/extension/screenshooter[screenshooter implementation for Arquillian Graphene] which builds on top of this core extension screenshooter API.
