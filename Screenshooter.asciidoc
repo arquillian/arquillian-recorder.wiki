@@ -1,8 +1,36 @@
 === Not just API
 In this repository you can find just high level API for implementing a whatever screenshooter you like. In the same time we are providing you two implementations, which differs in the platforms they are intended to be used for:
 
-* https://github.com/arquillian/arquillian-graphene/tree/master/extension/screenshooter[Arquillian Graphene screenshooter] - desktop browser level screenshots of web app, taken while running your Graphene (aka WebDriver on steroids) functional tests
-* https://github.com/arquillian/arquillian-droidium/tree/master/droidium-screenshooter[Arquillian Droidium screenshooter] - mobile level screenshots both of your Android native and web apps, taken while running Droidium functional tests
+* https://github.com/arquillian/arquillian-graphene/tree/master/extension/screenshooter[Arquillian Graphene screenshooter] - *desktop browser* level screenshots of your web app, taken while running Graphene (aka WebDriver on steroids) functional tests
+* https://github.com/arquillian/arquillian-droidium/tree/master/droidium-screenshooter[Arquillian Droidium screenshooter] - mobile level screenshots both of your *Android native and web apps*, taken while running Droidium functional tests
+
+=== Configuration
+
+Here you can find common configuration for all screenshooters. Some implementations has their specifics, to see them, please visit documentation for the particular screenshooter from above.
+
+. First step is to add particular screenshooter on the CLASS PATH. See documentation for your favorite screenshooter for more details.
+. Then following +arquillian.xml+ properties are supported within *screenshooter* qualifier:
+
+|===
+|Configuration Property|Description|Default Value
+
+|+takeBeforeTest+
+|take a screenshot after page loading, that is calling +WebDriver.get(String)+
+|false
+|+takeAfterTest+
+|take a screenshot as the last action in the test execution
+|false
+|+takeWhenTestFailed+
+|take a screenshot only when the test failed
+|true 
+|+rootDir+
+|folder where all screenshots will be placed
+|target
+|+screenshotType+
+|type of taken image
+|PNG
+
+|===
 
 === Method-level screenshots
 
