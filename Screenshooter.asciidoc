@@ -74,3 +74,50 @@ public class TestCase
     }
 }
 ----
+
+=== Manually taking screenshots
+
+Screenshots can be taken also manually. Screenshots are taken via 
+injected `Screenshooter` into test method (or test class).
+You take screenshots like follows:
+
+----
+@ArqullianResource Screenshooter screenshooter;
+
+@Test
+public void test() {
+  //same testing here
+  screenshooter.takeScreenshot();
+  //some testing over here as well;
+}
+----
+
+Screenshot is saved by default to `target/` directory. You can set where to save 
+all subsequently taken screenshots by calling, for example
+
+----
+screenshooter.setScreenshotTargetDir("target/some_dir");
+----
+
+You can take screenshots of different formats. Default format is PNG. You can take 
+PNG, GIF, JPEG, BMP and WBMP. The format of the screenshot is specified when you take 
+screenshot like
+
+----
+screenshooter.takeScreenshot(ScreenshotType.GIF)
+----
+
+File name of screenshot is by default a random string. You can name it like 
+
+----
+screenshooter.takeScreenshot("myScreenshot", ScreenshotType.GIF);
+screenshooter.takeScreenshot("myScreenshot2"); // taken as PNG
+----
+
+You can set the format of screenshots you want to take explicitly. From that point, 
+all screenshots will be of that format when not specified otherwise.
+
+----
+screenshooter.setScreensthotType(ScreenshotType.BMP);
+// all screenshots will be by default BMP images from now on
+----
