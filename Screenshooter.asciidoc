@@ -32,9 +32,9 @@ Here you can find common configuration for all screenshooters. Some implementati
 
 |===
 
-=== Method-level screenshots
+=== Test method-level configuration
 
-While taking screenshots, besides screenshooter configuration in +arquillian.xml+, you can specify your preferencies regarding of screenshot taking directly on methods by +Screenshot+ annotation put on particular test method. Doing so will override your configuration in +arquillian.xml+. Lets see an example:
+While taking screenshots, besides screenshooter configuration in +arquillian.xml+, you can specify your preferencies regarding of screenshot taking directly on methods by +Screenshot+ annotation put on particular test method. Doing so will override your global configuration in +arquillian.xml+. Lets see an example:
 
 Configuration in +arquillian.xml+:
 
