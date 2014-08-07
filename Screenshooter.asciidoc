@@ -15,7 +15,7 @@ Here you can find common configuration for all screenshooters. Some implementati
 |Configuration Property|Description|Default Value
 
 |+takeBeforeTest+
-|take a screenshot after page loading, that is calling +WebDriver.get(String)+
+|take a screenshot before testing begin (e.g. when testing web app, it is just after page is loaded)
 |false
 |+takeAfterTest+
 |take a screenshot as the last action in the test execution
