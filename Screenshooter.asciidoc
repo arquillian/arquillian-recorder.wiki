@@ -1,0 +1,44 @@
+=== Method-level screenshots
+
+While taking screenshots, besides screenshooter configuration in +arquillian.xml+, you can specify your preferencies regarding of screenshot taking directly on methods by +Screenshot+ annotation put on particular test method. Doing so will override your configuration in +arquillian.xml+. Lets see an example:
+
+Configuration in +arquillian.xml+:
+
+----
+<extension qualifier="screenshooter">
+    <property name="takeBeforeTest">false</property>
+    <property name="takeAfterTest">false</property>
+    <property name="takeWhenTestFailed">false</property>
+</extension>
+----
+
+Possible test case with supressed configuration by +Screenshot+ annotation:
+
+----
+@RuWith(Arquillian.class)
+@RunAsClient
+public class TestCase
+{
+    @Test
+    @Screenshot(takeBeforeTest = true, takeAfterTest = true)
+    public void test01()
+    {
+        // screenshots will be taken before and after test
+    }
+
+    @Test
+    @Screenshot // takeWhenTestFailed is by default true
+    public void test02()
+    {
+        // suppose this test fails so screenshot will be taken
+    }
+
+    @Test
+    public void test03()
+    {
+        // configuration taken from arquillian.xml
+    }
+}
+----
+
+You can take your screenshots even on every interaction with injected WebDriver. E.g. when you do +driver.get()+, screenshot will be taken. This is feature of https://github.com/arquillian/arquillian-graphene/tree/2.1.0.Alpha1/extension/screenshooter[screenshooter implementation for Arquillian Graphene] which builds on top of this core extension screenshooter API.
