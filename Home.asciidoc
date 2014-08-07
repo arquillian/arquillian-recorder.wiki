@@ -2,6 +2,6 @@
 
 Arquillian Recorder project brings neat reports of your Arquillian tests. Under following pages you can find more information how to incorporate particular features into your test suites.
 
-. For neat reports with detailed information about your test suite, checkout https://github.com/arquillian/arquillian-recorder/wiki/Reporter[Reporter]
-. To learn how to append into your reports also screenshots of your tests, checkout https://github.com/arquillian/arquillian-recorder/wiki/Screenshooter[Screenshooter]
-. The same with videos of your test suite, see https://github.com/arquillian/arquillian-recorder/wiki/Video-recorder[Video recorder]
+. For neat reports with detailed information about your test suite, checkout https://github.com/arquillian/arquillian-recorder/wiki/Reporter[Reporter] page.
+. To learn how to append into your reports also screenshots of your tests, checkout https://github.com/arquillian/arquillian-recorder/wiki/Screenshooter[Screenshooter] page.
+. The same with videos of your test suite, see https://github.com/arquillian/arquillian-recorder/wiki/Video-recorder[Video recorder] page.
