@@ -92,3 +92,34 @@ public class TestCase
     }
 }
 ----
+
+=== How to add custom language support?
+
+You just have to provide translated xsl template in your preffered language, for example for French support, you need to put translated arquillian_reporter_template.xsl to +src/main/resources/arquillian_reporter_templates/fr/+ in arquillian-recorder-reporter-api artifact.
+
+=== You say what to report
+
+It is impossible to know in advance what some particular Arquillian extension will need to report. For that matter, you can report you own properties into report tree by firing ordinary Arquillian event. Let's see an example:
+
+Please note that this is meant to be used from your own Arquillian extension and it is not supposed to be used directly it test class itself. Eventing and injecting as shown below is not JavaEE eventing. It is Arquillian's own eventing and injecting model you have to embed into your own Arquillian extension in order to report something. In case you want other resource to report besides what is ready for you https://github.com/arquillian/arquillian-recorder/tree/master/arquillian-recorder-reporter/arquillian-recorder-reporter-api/src/main/java/org/arquillian/recorder/reporter/model/entry[like here], send a PR or contact owner of this repository in order to implement that.
+
+[source, java]
+----
+@Inject private Event<PropertyReportEvent> propertyReportEvent;
+
+ScreenshotEntry propertyEntry = new ScreenshotEntry();
+
+propertyReportEvent.fire(new PropertyReportEvent(propertyEntry));
+----
+
+You see that you have to fire +PropertyReportEvent+ from reporter's SPI with an object which extends PropertyEntry from SPI. Reporting extension does not report screenshot entries on its own. That is the job of screenshooting extension itself so it just passes the event to reporting extension. Reporter just collects it and export to specified format.
+ 
+All possible entries you can fire are https://github.com/arquillian/arquillian-unified-recorder/tree/master/arquillian-recorder-reporter/arquillian-recorder-reporter-api/src/main/java/org/arquillian/recorder/reporter/model/entry[here].
+
+After firing the property, it gets hooked into the right place of report tree. So when screenshot property event in +Before+ is fired, it will appear in a method subtree. When videos are taken and +VideoEntry+ event was fired in +AfterClass+ or +AfterSuite+, it will be added into the right subtree as seen in the example.
+
+Due to JAXB restrictions, you can not fire nor marshall interfaces so it can not be done totally generic.
+
+=== How to export on purpose?
+
+You have to fire https://github.com/arquillian/arquillian-recorder/blob/master/arquillian-recorder-reporter/arquillian-recorder-reporter-spi/src/main/java/org/arquillian/recorder/reporter/event/ExportReport.java[ExportReport] event.
