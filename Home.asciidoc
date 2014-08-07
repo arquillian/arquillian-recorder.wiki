@@ -1,5 +1,5 @@
 = Arquillian Recorder docs
 
-. Reporter[Reporter]
-. Screenshooter[Screenshooter]
-. Video recorder[Video recorder]
+. https://github.com/arquillian/arquillian-recorder/wiki/Reporter[Reporter]
+. https://github.com/arquillian/arquillian-recorder/wiki/Screenshooter[Screenshooter]
+. https://github.com/arquillian/arquillian-recorder/wiki/Video-recorder[Video recorder]
