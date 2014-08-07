@@ -1,5 +1,5 @@
 = Arquillian Recorder docs
 
-. Reporter
-. Screenshooter
-. Video recorder
+. Reporter[Reporter]
+. Screenshooter[Screenshooter]
+. Video recorder[Video recorder]
