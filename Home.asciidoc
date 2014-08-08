@@ -6,8 +6,16 @@ Arquillian Recorder project brings neat reports of your Arquillian tests. Under 
 . To learn how to append into your reports also screenshots of your apps while testing, checkout https://github.com/arquillian/arquillian-recorder/wiki/Screenshooter[Screenshooter] page.
 . The same with videos of testing your apps, see https://github.com/arquillian/arquillian-recorder/wiki/Video-recorder[Video recorder] page.
 
+== How to build recorder?
+
+    mvn clean install
+
+== Where to file issues or bugs?
+
+* https://issues.jboss.org/browse/ARQ[Issue tracker], select component https://issues.jboss.org/browse/ARQ/component/12319240[Extension - Recorder]
+
 == Implementations
 
 * https://github.com/arquillian/arquillian-graphene/tree/master/extension/screenshooter[Arquillian Graphene screenshooter] - *desktop browser* level screenshots of your web app, taken while running Graphene (aka WebDriver on steroids) functional tests
 * https://github.com/arquillian/arquillian-droidium/tree/master/droidium-screenshooter[Arquillian Droidium screenshooter] - mobile level screenshots both of your *Android native and web apps*, taken while running Droidium functional tests
-* https://github.com/arquillian/arquillian-recorder/wiki/Video-recorder[Desktop video recorder] - provides the possibility to record tests as videos. Whole desktop is recorded.
+* https://github.com/arquillian/arquillian-recorder/wiki/Video-recorder[Desktop video recorder] - provides the possibility to *record tests as videos*. Whole desktop is recorded.
