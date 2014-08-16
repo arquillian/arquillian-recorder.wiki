@@ -1,4 +1,4 @@
-= Arquillian Recorder docs
+== Arquillian Recorder docs
 
 Arquillian Recorder project brings neat reports of your Arquillian tests. Under following pages you can find more information how to incorporate particular features into your test suites.
 
