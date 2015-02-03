@@ -18,4 +18,5 @@ Arquillian Recorder project brings neat reports of your Arquillian tests. Under 
 
 * https://github.com/arquillian/arquillian-graphene/tree/master/extension/screenshooter[Arquillian Graphene screenshooter] - *desktop browser* level screenshots of your web app, taken while running Graphene (aka WebDriver on steroids) functional tests
 * https://github.com/arquillian/arquillian-droidium/tree/master/droidium-screenshooter[Arquillian Droidium screenshooter] - mobile level screenshots both of your *Android native and web apps*, taken while running Droidium functional tests
+* https://github.com/arquillian/arquillian-droidium/tree/master/droidium-recorder[Arquillian Droidium video recorder] - makes videos of your Android physical device of API level 19+ so your Android tests are recorder and reported into Reporter in this repository.
 * https://github.com/arquillian/arquillian-recorder/wiki/Video-recorder[Desktop video recorder] - provides the possibility to *record tests as videos*. Whole desktop is recorded.
