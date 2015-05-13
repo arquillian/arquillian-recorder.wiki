@@ -49,7 +49,7 @@ Configuration in +arquillian.xml+:
 Possible test case with supressed configuration by +Screenshot+ annotation:
 
 ----
-@RuWith(Arquillian.class)
+@RunWith(Arquillian.class)
 @RunAsClient
 public class TestCase
 {
@@ -75,6 +75,28 @@ public class TestCase
 }
 ----
 
+=== Blurring screenshots
+
+Sometimes for privacy reasons, it may be required to blur screenshots. Arquillian Recorder has +@Blur+ annotation to set that screenshot should be blurred.
+
+With +@Blur+ you can set the level of blurring you want to apply: _NONE_, _LOW_ (default), _MEDIUM_ or _HIGH_.
+
+The annotation can be place only in one test method to blur only screenshots taken during that test execution or at class level to blur all screenshots.
+
+An example of usage:
+
+----
+pubic class TestClass 
+{
+
+    @Blur(BlurLevel.LOW)
+    public void test() 
+    {
+
+    }
+}
+----
+
 === Manually taking screenshots
 
 Screenshots can be taken also manually. Screenshots are taken via 
@@ -82,10 +104,11 @@ injected `Screenshooter` into test method (or test class).
 You take screenshots like follows:
 
 ----
-@ArqullianResource Screenshooter screenshooter;
+@ArquillianResource Screenshooter screenshooter;
 
 @Test
-public void test() {
+public void test() 
+{
   //same testing here
   screenshooter.takeScreenshot();
   //some testing over here as well;
