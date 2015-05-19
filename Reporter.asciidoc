@@ -68,6 +68,8 @@ Please put this extension definition into +arquillian.xml+ in order to bootstrap
 |+asciidocStandardCompliant+
 |If false, export will be an AsciiDoc document to be rendered by Asciidoctor, if true, generated AsciiDoc document will be compliant with standard format.
 |false
+|+asciiDocAttributesFile+
+|In case you are using AsciiDoc, you can set an AsciiDoc file location that is imported on header section of generated AsciiDoc report. This file is used to set AsciiDoc attributes to report. 
 |===
 
 === How does it work?
