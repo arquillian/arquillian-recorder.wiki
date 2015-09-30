@@ -54,7 +54,7 @@ Possible test case with supressed configuration by +Screenshot+ annotation:
 public class TestCase
 {
     @Test
-    @Screenshot(takeBeforeTest = true, takeAfterTest = true)
+    @Screenshot(takeBeforeTest = true, takeAfterTest = true, takeWhenTestFailed = false)
     public void test01()
     {
         // screenshots will be taken before and after test
