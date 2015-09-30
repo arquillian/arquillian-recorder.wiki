@@ -18,7 +18,7 @@ Here you can find common configuration for all screenshooters. Some implementati
 |take a screenshot before testing begin (e.g. when testing web app, it is just after page is loaded)
 |false
 |+takeAfterTest+
-|take a screenshot as the last action in the test execution
+|take a screenshot as the last action in the test execution (even if the test fails)
 |false
 |+takeWhenTestFailed+
 |take a screenshot only when the test failed
