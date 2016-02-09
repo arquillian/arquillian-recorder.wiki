@@ -45,7 +45,7 @@ Takes video of whole test suite.
 === takeOnlyOnFail
 ==== default: true
 
-Video is recorder for a test and it is not deleted when the test method fails. When test method finishes with success, video is not saved.
+Video is recorded for a test and it is not deleted when the test method fails. When test method finishes with success, video is not saved.
 
 === videoName:
 ==== default: record
